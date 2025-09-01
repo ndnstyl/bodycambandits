@@ -1,33 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SaaSify - Next.js SaaS Framework
+
+This is a Next.js 15+ SaaS framework foundation designed to help you build your SaaS application faster. It comes with a set of pre-configured tools and components to get you started.
+
+## Features
+
+-   **Next.js 15+ App Router:** The latest and greatest from Next.js.
+-   **TypeScript:** For type-safe code.
+-   **Tailwind CSS v4:** A utility-first CSS framework for rapid UI development.
+-   **shadcn/ui:** A collection of beautifully designed, accessible, and customizable components.
+-   **Dark Mode:** Light and dark mode support with `next-themes`.
+-   **ESLint & Prettier:** For consistent code style and quality.
+-   **GitHub Actions:** A basic CI/CD workflow to get you started with automated builds and tests.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+-   [Node.js](https://nodejs.org/en/) (v18 or later)
+-   [npm](https://www.npmjs.com/)
+
+### Installation
+
+1.  Clone the repository:
+
+    ```bash
+    git clone https://github.com/ndnstyl/bodycambandits.git
+    ```
+
+2.  Navigate to the project directory:
+
+    ```bash
+    cd bodycambandits/saas-framework
+    ```
+
+3.  Install the dependencies:
+
+    ```bash
+    npm install
+    ```
+
+4.  Create a `.env.local` file by copying the `.env.local.example` file and add your environment variables:
+
+    ```bash
+    cp .env.local.example .env.local
+    ```
+
+5.  Run the development server:
+
+    ```bash
+    npm run dev
+    ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+To learn more about the technologies used in this framework, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+-   [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+-   [shadcn/ui Documentation](https://ui.shadcn.com/) - learn about the components used in this framework.
+-   [Tailwind CSS Documentation](https://tailwindcss.com/docs) - learn about the utility-first CSS framework.
 
 ## Deploy on Vercel
 
