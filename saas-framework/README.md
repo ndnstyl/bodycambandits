@@ -51,7 +51,7 @@ This is a Next.js 15+ SaaS framework foundation designed to help you build your 
     npm run dev
     ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:8080](http://localhost:8080) with your browser to see the result.
 
 ## Learn More
 
